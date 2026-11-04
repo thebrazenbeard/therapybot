@@ -272,6 +272,8 @@ def create_server(port=8768, database=None, model_url=None, model_name=None):
 def main():
     import argparse
     import webbrowser
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="TherapyBot local prototype")
     parser.add_argument("--port", type=int, default=8768)
     parser.add_argument("--database", help="Local SQLite encrypted-vault path")
